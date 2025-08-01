@@ -1,0 +1,58 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+section {
+  padding: 40px 20px;
+}
+.home {
+  background-image: url('assets/background.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  position: relative;
+  color: white;
+}
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.overlay h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+.overlay p {
+  font-size: 1.5rem;
+}
+.about, .resume, .contact {
+  max-width: 800px;
+  margin: auto;
+}
+form {
+  display: flex;
+  flex-direction: column;
+}
+input, textarea {
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 1rem;
+}
+button {
+  padding: 10px;
+  font-size: 1rem;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+button:hover {
+  background: #555;
+}
